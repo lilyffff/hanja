@@ -1,0 +1,21 @@
+<backup_rules>
+<full-backup-content>
+    <include>
+        <data>
+            <files>
+                <file>app/src/main/assets/data/</file>
+            </files>
+        </data>
+    </include>
+</full-backup-content>
+<partial-backup-content>
+    <include>
+        <data>
+            <files>
+                <file>app/src/main/java/com/hanja/</file>
+                <file>app/src/main/res/</file>
+            </files>
+        </data>
+    </include>
+</partial-backup-content>
+</backup_rules>

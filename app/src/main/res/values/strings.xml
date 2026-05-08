@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">HANJA</string>
+    <string name="welcome_message">환영합니다! 한자 학습 앱에 오신 것을 환영합니다.</string>
+    <string name="vocabulary_title">단어장</string>
+    <string name="quiz_title">퀴즈</string>
+    <string name="search_title">검색</string>
+    <string name="settings_title">설정</string>
+    <string name="term_detail_title">단어 상세</string>
+    <string name="original_meaning">원래 의미</string>
+    <string name="subject_meaning">주제 의미</string>
+    <string name="select_quiz_mode">퀴즈 모드 선택</string>
+    <string name="multiple_choice_quiz">객관식 퀴즈</string>
+    <string name="initial_consonant_quiz">초성 퀴즈</string>
+    <string name="hanja_match_quiz">한자 매칭 퀴즈</string>
+    <string name="search_hint">태그로 검색하세요...</string>
+    <string name="manage_subjects">주제 관리</string>
+    <string name="settings_description">앱 설정을 관리합니다.</string>
+</resources>
